@@ -2,7 +2,7 @@
   "id": "midbar-gp",
   "name": "MIDBAR GP",
   "short_name": "MIDBAR GP",
-  "description": "Гоночный симулятор трёх израильских трасс: Пецаэль, Арад и Motor City.",
+  "description": "Гоночный симулятор: Пецаэль, Арад, Motor City, подъём Маале-Акрабим и Лагуна Сека.",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
